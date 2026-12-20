@@ -1,0 +1,304 @@
+{
+  "slug": "christmas-cranberry-orange-pot-roast-cheesy-mash",
+  "title": "Christmas Pot Roast with Cranberry Orange Gravy and Cheesy Mash",
+  "description": "Fall-apart chuck roast braised in a rich cranberry orange gravy, topped with golden Gruyère and Parmesan mashed potatoes and a glossy cranberry and orange Christmas topping.",
+  "cuisine": "American",
+  "meal_type": "Dinner",
+  "protein": "Beef",
+  "dietary": [
+    "High Protein"
+  ],
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 270,
+  "servings": 8,
+  "is_side": false,
+  "healthy": false,
+  "pairs_with": [],
+  "ingredients": [
+    {
+      "id": 0,
+      "amount": "3.5",
+      "unit": "lb",
+      "name": "boneless beef chuck roast (3 to 4 lb) (roast)"
+    },
+    {
+      "id": 1,
+      "amount": "2",
+      "unit": "tsp",
+      "name": "kosher salt (roast)"
+    },
+    {
+      "id": 2,
+      "amount": "1",
+      "unit": "tsp",
+      "name": "cracked black pepper (roast)"
+    },
+    {
+      "id": 3,
+      "amount": "2",
+      "unit": "tbsp",
+      "name": "olive oil (roast)"
+    },
+    {
+      "id": 4,
+      "amount": "2",
+      "unit": "tbsp",
+      "name": "butter (roast)"
+    },
+    {
+      "id": 5,
+      "amount": "2",
+      "unit": "",
+      "name": "onions, diced (roast)"
+    },
+    {
+      "id": 6,
+      "amount": "4",
+      "unit": "",
+      "name": "carrots, cut into chunks (roast)"
+    },
+    {
+      "id": 7,
+      "amount": "4",
+      "unit": "",
+      "name": "garlic cloves, minced (roast)"
+    },
+    {
+      "id": 8,
+      "amount": "2",
+      "unit": "tbsp",
+      "name": "tomato paste (roast)"
+    },
+    {
+      "id": 9,
+      "amount": "2",
+      "unit": "tbsp",
+      "name": "all-purpose flour (roast)"
+    },
+    {
+      "id": 10,
+      "amount": "1",
+      "unit": "cup",
+      "name": "dry red wine (roast)"
+    },
+    {
+      "id": 11,
+      "amount": "2",
+      "unit": "cups",
+      "name": "beef broth (roast)"
+    },
+    {
+      "id": 12,
+      "amount": "0.5",
+      "unit": "cup",
+      "name": "cranberry sauce (roast)"
+    },
+    {
+      "id": 13,
+      "amount": "0.5",
+      "unit": "cup",
+      "name": "fresh cranberries (roast)"
+    },
+    {
+      "id": 14,
+      "amount": "1",
+      "unit": "tbsp",
+      "name": "Worcestershire sauce (roast)"
+    },
+    {
+      "id": 15,
+      "amount": "1",
+      "unit": "tbsp",
+      "name": "balsamic vinegar (roast)"
+    },
+    {
+      "id": 16,
+      "amount": "1",
+      "unit": "tbsp",
+      "name": "Dijon mustard (roast)"
+    },
+    {
+      "id": 17,
+      "amount": "1",
+      "unit": "",
+      "name": "orange, zested (roast)"
+    },
+    {
+      "id": 18,
+      "amount": "2",
+      "unit": "tsp",
+      "name": "rosemary (roast)"
+    },
+    {
+      "id": 19,
+      "amount": "2",
+      "unit": "tsp",
+      "name": "thyme (roast)"
+    },
+    {
+      "id": 20,
+      "amount": "1",
+      "unit": "tsp",
+      "name": "smoked paprika (roast)"
+    },
+    {
+      "id": 21,
+      "amount": "0.5",
+      "unit": "tsp",
+      "name": "cinnamon (roast)"
+    },
+    {
+      "id": 22,
+      "amount": "0.25",
+      "unit": "tsp",
+      "name": "nutmeg (roast)"
+    },
+    {
+      "id": 23,
+      "amount": "1",
+      "unit": "tsp",
+      "name": "dried orange peel (roast)"
+    },
+    {
+      "id": 24,
+      "amount": "3",
+      "unit": "lb",
+      "name": "Yukon Gold potatoes, peeled and cut into chunks (mash)"
+    },
+    {
+      "id": 25,
+      "amount": "4",
+      "unit": "",
+      "name": "garlic cloves, minced (mash)"
+    },
+    {
+      "id": 26,
+      "amount": "0.5",
+      "unit": "cup",
+      "name": "butter, browned (mash)"
+    },
+    {
+      "id": 27,
+      "amount": "0.75",
+      "unit": "cup",
+      "name": "heavy cream, warmed (mash)"
+    },
+    {
+      "id": 28,
+      "amount": "0.5",
+      "unit": "cup",
+      "name": "sour cream (mash)"
+    },
+    {
+      "id": 29,
+      "amount": "1",
+      "unit": "cup",
+      "name": "Gruyère, shredded, divided (mash)"
+    },
+    {
+      "id": 30,
+      "amount": "0.5",
+      "unit": "cup",
+      "name": "Parmesan, grated, divided (mash)"
+    },
+    {
+      "id": 31,
+      "amount": "1",
+      "unit": "tsp",
+      "name": "balsamic glaze (mash)"
+    },
+    {
+      "id": 32,
+      "amount": "1",
+      "unit": "tsp",
+      "name": "Worcestershire sauce (mash)"
+    },
+    {
+      "id": 33,
+      "amount": "",
+      "unit": "",
+      "name": "salt and pepper, to taste (mash)"
+    },
+    {
+      "id": 34,
+      "amount": "1",
+      "unit": "cup",
+      "name": "fresh cranberries (topping)"
+    },
+    {
+      "id": 35,
+      "amount": "1",
+      "unit": "",
+      "name": "orange, thinly sliced (topping)"
+    },
+    {
+      "id": 36,
+      "amount": "2",
+      "unit": "tbsp",
+      "name": "maple syrup (topping)"
+    },
+    {
+      "id": 37,
+      "amount": "1",
+      "unit": "tbsp",
+      "name": "butter (topping)"
+    },
+    {
+      "id": 38,
+      "amount": "1",
+      "unit": "tsp",
+      "name": "balsamic vinegar (topping)"
+    },
+    {
+      "id": 39,
+      "amount": "",
+      "unit": "",
+      "name": "fresh rosemary, thyme, and flaky salt, for garnish (topping)"
+    }
+  ],
+  "instructions": [
+    {
+      "time_cue": "T–5 hrs",
+      "text": "Heat the oven to 325°F. Pat the roast dry and season all over with {1} kosher salt and {2} black pepper. Heat {3} olive oil in a large Dutch oven over medium-high and sear the roast 4 to 5 minutes per side until deeply browned. Transfer to a plate."
+    },
+    {
+      "time_cue": "T–4 hr 45 min",
+      "text": "Lower the heat to medium and melt {4} butter in the pot. Sauté the onions and carrots 5 to 6 minutes until softened. Add the garlic, {8} tomato paste, and {9} flour and stir 1 to 2 minutes until the paste darkens."
+    },
+    {
+      "time_cue": "T–4 hr 40 min",
+      "text": "Deglaze with {10} red wine, scraping up the browned bits, and simmer 2 minutes. Stir in {11} beef broth, {12} cranberry sauce, {13} fresh cranberries, {14} Worcestershire, {15} balsamic vinegar, {16} Dijon, the orange zest, {18} rosemary, {19} thyme, {20} smoked paprika, {21} cinnamon, {22} nutmeg, and {23} dried orange peel."
+    },
+    {
+      "time_cue": "T–4 hr 30 min",
+      "text": "Return the beef and any juices to the pot. Cover and bake 3 to 4 hours, until the beef falls apart with a fork."
+    },
+    {
+      "time_cue": "T–1 hr 20 min",
+      "text": "Put the potatoes in a large pot of cold salted water. Bring to a boil and cook 15 to 20 minutes until fork-tender. Drain well."
+    },
+    {
+      "time_cue": "T–1 hr",
+      "text": "Remove the beef from the oven and raise the oven to 425°F. Remove any herb stems, then shred the beef with two forks directly in the gravy."
+    },
+    {
+      "time_cue": "T–55 min",
+      "text": "Brown {26} butter in a saucepan over medium until nutty and golden. Add the garlic and cook 30 seconds. Mash the potatoes with the garlic butter, {27} heavy cream, {28} sour cream, {31} balsamic glaze, {32} Worcestershire, and half of the Gruyère and Parmesan. Season with salt and pepper."
+    },
+    {
+      "time_cue": "T–45 min",
+      "text": "Spread the mash over the shredded beef and sprinkle with the remaining Gruyère and Parmesan. Bake uncovered 20 to 25 minutes, then broil 2 to 4 minutes until golden. Watch it closely under the broiler."
+    },
+    {
+      "time_cue": "T–15 min",
+      "text": "Melt {37} butter in a skillet over medium. Add {34} cranberries, the orange slices, {36} maple syrup, and {38} balsamic vinegar and cook 5 to 8 minutes, until the cranberries just start to burst and the orange slices glaze."
+    },
+    {
+      "time_cue": "T–0",
+      "text": "Spoon the topping over the potatoes and finish with fresh rosemary, thyme, and flaky salt. Serve hot."
+    }
+  ],
+  "notes": "Use an oven-safe Dutch oven so the whole dish goes from braise to broiler in one pot. If there is a lot of gravy after shredding, ladle some off before adding the mash so the potatoes sit on top instead of sinking, and serve the extra gravy on the side.\n\nThe herbs are listed as dried; if you use fresh rosemary and thyme sprigs in the braise instead, fish out the stems before shredding.\n\nThe topping is best made right before serving so the orange slices stay bright.",
+  "source_name": null,
+  "source_url": null
+}
