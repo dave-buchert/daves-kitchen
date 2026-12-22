@@ -3,7 +3,7 @@
   "title": "Brown Sugar\u2013Mustard Glazed Ham",
   "description": "A holiday-worthy baked ham with a caramelized brown sugar, whole grain mustard, and honey glaze. Cooked low and slow under foil to stay moist, then finished at high heat for a crisp, flavorful crust.",
   "cuisine": "American",
-  "meal_type": "Dinner",
+  "meal_type": "Main",
   "protein": "Pork",
   "dietary": [
     "Gluten-Free"
@@ -12,7 +12,9 @@
   "cook_time_minutes": 270,
   "servings": 10,
   "is_side": false,
-  "pairs_with": [],
+  "pairs_with": [
+    "savory-mashed-yams"
+  ],
   "source_url": "https://www.epicurious.com/recipes/food/views/old-fashioned-ham-with-brown-sugar-and-mustard-glaze-241636",
   "ingredients": [
     {

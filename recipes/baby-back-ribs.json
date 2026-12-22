@@ -3,7 +3,7 @@
   "title": "Baby Back Ribs",
   "description": "Low-and-slow oven-baked baby back ribs with a brown sugar dry rub, finished with homemade BBQ sauce. Tender, fall-off-the-bone, deeply smoky.",
   "cuisine": "American",
-  "meal_type": "Dinner",
+  "meal_type": "Main",
   "protein": "Pork",
   "dietary": [
     "Gluten-Free",
@@ -18,7 +18,8 @@
     "roasted-fingerling-potatoes",
     "sauteed-green-beans-onions",
     "cornbread-with-corn",
-    "cilantro-lime-coleslaw"
+    "cilantro-lime-coleslaw",
+    "savory-mashed-yams"
   ],
   "ingredients": [
     {

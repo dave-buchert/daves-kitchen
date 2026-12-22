@@ -3,7 +3,7 @@
   "title": "Maple-Glazed Salmon",
   "description": "A simple three-ingredient glaze of maple syrup, bourbon, and Dijon reduced into a syrupy finish for cedar plank salmon. Also excellent on pork chops.",
   "cuisine": "American",
-  "meal_type": "Dinner",
+  "meal_type": "Main",
   "protein": "Fish",
   "dietary": [
     "Gluten-Free",
@@ -17,7 +17,8 @@
   "pairs_with": [
     "roasted-fingerling-potatoes",
     "grilled-asparagus",
-    "lemon-herb-quinoa"
+    "lemon-herb-quinoa",
+    "savory-mashed-yams"
   ],
   "source_name": "Sandy",
   "source_url": null,

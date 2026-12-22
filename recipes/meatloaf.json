@@ -3,7 +3,7 @@
   "title": "Meatloaf",
   "description": "Classic two-loaf meatloaf with a panade of breadcrumbs and half-and-half for a rich, tender texture, finished with a ketchup-brown sugar glaze.",
   "cuisine": "American",
-  "meal_type": "Dinner",
+  "meal_type": "Main",
   "protein": "Beef",
   "dietary": [
     "High Protein"
@@ -16,7 +16,8 @@
   "pairs_with": [
     "roasted-fingerling-potatoes",
     "lemon-roasted-potatoes",
-    "sauteed-green-beans-onions"
+    "sauteed-green-beans-onions",
+    "savory-mashed-yams"
   ],
   "ingredients": [
     {

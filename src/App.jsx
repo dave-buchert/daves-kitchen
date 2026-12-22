@@ -217,7 +217,7 @@ function RecipeCard({ recipe, onClick, allRecipes }) {
         </p>
       )}
       <div style={{ display: "flex", gap: 6, flexWrap: "wrap", marginTop: 4 }}>
-        {recipe.meal_type && recipe.meal_type !== "Dinner" && <Badge label={recipe.meal_type} color="slate" />}
+        {recipe.meal_type && <Badge label={recipe.meal_type} color="slate" />}
         {recipe.protein && <Badge label={recipe.protein} color="coral" />}
         {recipe.cuisine && <Badge label={recipe.cuisine} color="blue" />}
         {totalTime > 0 && <Badge label={`${totalTime} min`} color="slate" />}
@@ -338,7 +338,7 @@ function RecipeDetail({ recipe, onBack, allRecipes, onNavigate }) {
       <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 24 }}>
         {recipe.healthy && <Badge label="✓ Healthy" color="green" />}
         {recipe.cuisine && <Badge label={recipe.cuisine} color="blue" />}
-        {recipe.meal_type && recipe.meal_type !== "Dinner" && <Badge label={recipe.meal_type} color="slate" />}
+        {recipe.meal_type && <Badge label={recipe.meal_type} color="slate" />}
         {recipe.protein && <Badge label={recipe.protein} color="coral" />}
         {(recipe.dietary || []).map(d => <Badge key={d} label={d} color="green" />)}
       </div>
@@ -472,7 +472,7 @@ function FilterBar({ filters, setFilters, recipes }) {
   const SECTION_MEAL_TYPES = [];
   const cuisines = [...new Set(recipes.map(r => r.cuisine).filter(Boolean))].sort();
   const mealTypes = [...new Set(recipes.map(r => r.meal_type).filter(Boolean))]
-    .filter(v => !SECTION_MEAL_TYPES.includes(v) && v !== "Dinner").sort();
+    .filter(v => !SECTION_MEAL_TYPES.includes(v)).sort();
   const proteins = [...new Set(recipes.map(r => r.protein).filter(Boolean))].sort();
   const dietaryTags = [...new Set(recipes.flatMap(r => r.dietary || []).filter(Boolean))].sort();
 

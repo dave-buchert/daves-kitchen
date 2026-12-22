@@ -25,7 +25,7 @@ A public recipe site at https://daves-kitchen.pages.dev built with React, hosted
   "title": "Full Recipe Title",
   "description": "1-2 sentence description shown on card and detail page",
   "cuisine": "American | Italian | Mediterranean | Asian | Mexican | etc",
-  "meal_type": "Breakfast | Lunch | Dinner | Salad | Snack | Dessert | Side",
+  "meal_type": "Main | Breakfast | Salad | Soup | Side | Appetizer | Snack | Dessert | Drink",
   "protein": "Chicken | Beef | Turkey | Fish | Pork | Eggs | null",
   "dietary": ["Vegetarian", "Vegan", "Gluten-Free", "High Protein", "High Fiber", "Dairy-Free"],
   "prep_time_minutes": 10,
@@ -59,7 +59,9 @@ A public recipe site at https://daves-kitchen.pages.dev built with React, hosted
 - **notes**: plain text, supports \n\n paragraph breaks
 
 ## Existing meal_type values
-Breakfast, Lunch, Dinner, Salad, Snack
+Main, Breakfast, Salad, Soup, Side, Appetizer, Snack, Dessert, Drink
+
+Use Main (not Dinner) for main dishes.
 
 ## Site structure
 - /recipes/*.json — one file per recipe

@@ -3,7 +3,7 @@
   "title": "Lemon Herb Roasted Spatchcock Chicken",
   "description": "Spatchcocked chicken rubbed with lemon, garlic, rosemary, and thyme, oven-roasted at high heat until golden and crispy. Faster and more evenly cooked than a whole bird.",
   "cuisine": "American",
-  "meal_type": "Dinner",
+  "meal_type": "Main",
   "protein": "Chicken",
   "dietary": [
     "Gluten-Free",
@@ -19,7 +19,8 @@
     "roasted-fingerling-potatoes",
     "lemon-roasted-potatoes",
     "grilled-asparagus",
-    "greek-salad"
+    "greek-salad",
+    "savory-mashed-yams"
   ],
   "ingredients": [
     {

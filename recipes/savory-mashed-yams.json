@@ -1,0 +1,83 @@
+{
+  "slug": "savory-mashed-yams",
+  "title": "Savory Mashed Yams",
+  "description": "Boiled orange yams mashed with garlic, olive oil, and Greek yogurt instead of butter, cream, and brown sugar. Creamy, lightly spiced, and about 1g saturated fat per serving.",
+  "cuisine": "American",
+  "meal_type": "Side",
+  "protein": null,
+  "dietary": [
+    "Vegetarian",
+    "Gluten-Free"
+  ],
+  "prep_time_minutes": 10,
+  "cook_time_minutes": 20,
+  "servings": 2,
+  "is_side": true,
+  "healthy": true,
+  "pairs_with": [
+    "brown-sugar-mustard-glazed-ham",
+    "lemon-herb-roasted-spatchcock-chicken",
+    "spatchcock-grilled-chicken",
+    "maple-glazed-salmon",
+    "meatloaf",
+    "baby-back-ribs"
+  ],
+  "ingredients": [
+    {
+      "amount": "1",
+      "unit": "lb",
+      "name": "orange yams (sweet potatoes), peeled and cut into 1-inch chunks"
+    },
+    {
+      "amount": "2",
+      "unit": "",
+      "name": "garlic cloves, peeled"
+    },
+    {
+      "amount": "1",
+      "unit": "tbsp",
+      "name": "extra virgin olive oil"
+    },
+    {
+      "amount": "0.25",
+      "unit": "cup",
+      "name": "plain nonfat Greek yogurt, room temperature"
+    },
+    {
+      "amount": "0.25",
+      "unit": "tsp",
+      "name": "ground cinnamon"
+    },
+    {
+      "amount": "0.25",
+      "unit": "tsp",
+      "name": "iodized salt"
+    },
+    {
+      "amount": "0.25",
+      "unit": "tsp",
+      "name": "black pepper"
+    },
+    {
+      "amount": "1",
+      "unit": "tsp",
+      "name": "fresh lime or orange juice"
+    }
+  ],
+  "instructions": [
+    {
+      "text": "Put {0} yams and {1} garlic cloves in a pot and cover with cold water by 1 inch. Bring to a boil (induction level 8), then reduce to a simmer (level 4 to 5) and cook 12 to 15 minutes, until a fork slides in easily."
+    },
+    {
+      "text": "Drain well and return to the hot pot, off the heat. Let the steam escape for 2 minutes so the mash isn't watery."
+    },
+    {
+      "text": "Add {2} olive oil, {4} cinnamon, {5} salt, and {6} black pepper. Mash by hand. A blender or food processor can turn it gluey."
+    },
+    {
+      "text": "Off the heat, stir in {3} Greek yogurt and {7} citrus juice. Taste and adjust the salt."
+    }
+  ],
+  "notes": "Optional: top with chopped toasted walnuts or pecans. For a smoky version, swap the cinnamon for smoked paprika and cumin. Reheats well over low heat (level 2 to 3) with a splash of water.",
+  "image_url": null
+}

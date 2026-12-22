@@ -3,7 +3,7 @@
   "title": "Spatchcock Grilled Chicken",
   "description": "Whole chicken spatchcocked, rubbed with avocado oil and Herbs de Provence, grilled at 400\u2013425\u00b0F with the lid closed and turned every 15 minutes. Crisp skin, juicy meat throughout.",
   "cuisine": "American",
-  "meal_type": "Dinner",
+  "meal_type": "Main",
   "protein": "Chicken",
   "dietary": [
     "Gluten-Free",
@@ -17,7 +17,8 @@
   "healthy": true,
   "pairs_with": [
     "roasted-fingerling-potatoes",
-    "grilled-asparagus"
+    "grilled-asparagus",
+    "savory-mashed-yams"
   ],
   "ingredients": [
     {
