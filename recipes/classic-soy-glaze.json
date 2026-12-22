@@ -3,7 +3,7 @@
   "title": "Classic Soy Glaze",
   "description": "A balanced, glossy soy glaze with three ingredients. Salty-sweet with a clean shine. Keeps for two weeks refrigerated and works on salmon, chicken, roasted vegetables, and more.",
   "cuisine": "Asian",
-  "meal_type": "Side",
+  "meal_type": "Sauce",
   "protein": null,
   "dietary": [
     "Dairy-Free",
@@ -13,7 +13,7 @@
   "prep_time_minutes": 2,
   "cook_time_minutes": 8,
   "servings": 8,
-  "is_side": true,
+  "is_side": false,
   "healthy": true,
   "pairs_with": [
     "salmon-avocado-brown-rice-bowls",

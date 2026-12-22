@@ -3,7 +3,7 @@
   "title": "Red Wine Reduction Sauce",
   "description": "A classic pan sauce with shallot, garlic, thyme, and butter. Ready in 20 minutes. Works over steak, pork chops, or roasted chicken.",
   "cuisine": "American",
-  "meal_type": "Side",
+  "meal_type": "Sauce",
   "protein": null,
   "dietary": [
     "Vegetarian",
@@ -12,7 +12,7 @@
   "prep_time_minutes": 5,
   "cook_time_minutes": 20,
   "servings": 4,
-  "is_side": true,
+  "is_side": false,
   "healthy": false,
   "pairs_with": [
     "chimichurri-steak-broccolini",

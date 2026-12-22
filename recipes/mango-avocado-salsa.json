@@ -3,7 +3,7 @@
   "title": "Mango-Avocado Salsa",
   "description": "Fresh mango and avocado with lime, jalape\u00f1o, and cilantro. Works as a sauce, topping, or standalone side. Especially good with crab cakes and grilled fish.",
   "cuisine": "American",
-  "meal_type": "Side",
+  "meal_type": "Sauce",
   "protein": "",
   "dietary": [
     "Vegan",
@@ -14,7 +14,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 0,
   "servings": 4,
-  "is_side": true,
+  "is_side": false,
   "healthy": true,
   "pairs_with": [
     "pico-de-gallo"

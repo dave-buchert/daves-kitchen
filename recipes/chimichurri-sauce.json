@@ -3,7 +3,7 @@
   "title": "Chimichurri Sauce",
   "description": "A bright, garlicky Argentine herb sauce with parsley, red wine vinegar, and olive oil. Works on steak, grilled chicken, fish, or vegetables.",
   "cuisine": "American",
-  "meal_type": "Side",
+  "meal_type": "Sauce",
   "protein": null,
   "dietary": [
     "Vegetarian",
@@ -14,7 +14,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 0,
   "servings": 6,
-  "is_side": true,
+  "is_side": false,
   "healthy": true,
   "pairs_with": [
     "chimichurri-steak-broccolini",

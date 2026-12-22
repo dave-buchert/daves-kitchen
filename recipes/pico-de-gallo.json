@@ -3,7 +3,7 @@
   "title": "Pico de Gallo",
   "description": "Simple fresh salsa \u2014 tomato, red onion, jalape\u00f1o, cilantro, lime. Ready in 10 minutes, best after 20 minutes of rest. Use as a topping for bowls, tacos, eggs, or anything.",
   "cuisine": "Mexican",
-  "meal_type": "Side",
+  "meal_type": "Sauce",
   "protein": null,
   "dietary": [
     "Dairy-Free",
@@ -14,7 +14,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 0,
   "servings": 4,
-  "is_side": true,
+  "is_side": false,
   "pairs_with": [
     "pork-chop-taco-bowl"
   ],

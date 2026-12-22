@@ -3,7 +3,7 @@
   "title": "Classic Herbed Butter",
   "description": "Softened butter blended with fresh parsley, chives, and thyme. Keeps for two weeks refrigerated or freeze for longer. Finishes steaks, fish, chicken, vegetables, and bread.",
   "cuisine": "American",
-  "meal_type": "Side",
+  "meal_type": "Sauce",
   "protein": null,
   "dietary": [
     "Vegetarian",
@@ -12,7 +12,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 0,
   "servings": 8,
-  "is_side": true,
+  "is_side": false,
   "healthy": false,
   "pairs_with": [
     "spatchcock-grilled-chicken",

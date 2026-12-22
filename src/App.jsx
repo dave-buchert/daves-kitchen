@@ -458,7 +458,7 @@ function RecipeDetail({ recipe, onBack, allRecipes, onNavigate }) {
                 }}
               >
                 <span style={{ fontSize: 14, color: "#2C2C2A", fontWeight: 500 }}>{r.title}</span>
-                <span style={{ fontSize: 12, color: "#993C1D" }}>{r.is_side ? "Side" : "Main"} →</span>
+                <span style={{ fontSize: 12, color: "#993C1D" }}>{r.is_side ? "Side" : (r.meal_type || "Main")} →</span>
               </div>
             ))}
           </div>
@@ -588,10 +588,14 @@ export default function App() {
   const SOUP_TYPES = ["Soup"];
   const DESSERT_TYPES = ["Dessert"];
   const DRINK_TYPES = ["Drink"];
-  const SECTION_TYPES = [...SNACK_TYPES, ...SALAD_TYPES, ...SOUP_TYPES, ...DESSERT_TYPES, ...DRINK_TYPES];
+  const BREAKFAST_TYPES = ["Breakfast"];
+  const SAUCE_TYPES = ["Sauce"];
+  const SECTION_TYPES = [...BREAKFAST_TYPES, ...SAUCE_TYPES, ...SNACK_TYPES, ...SALAD_TYPES, ...SOUP_TYPES, ...DESSERT_TYPES, ...DRINK_TYPES];
   const sort = arr => [...arr].sort((a, b) => a.title.localeCompare(b.title));
   const mains = sort(filtered.filter(r => !r.is_side && !SECTION_TYPES.includes(r.meal_type)));
   const sides = sort(filtered.filter(r => r.is_side));
+  const breakfasts = sort(filtered.filter(r => !r.is_side && BREAKFAST_TYPES.includes(r.meal_type)));
+  const sauces = sort(filtered.filter(r => !r.is_side && SAUCE_TYPES.includes(r.meal_type)));
   const salads = sort(filtered.filter(r => !r.is_side && SALAD_TYPES.includes(r.meal_type)));
   const soups = sort(filtered.filter(r => !r.is_side && SOUP_TYPES.includes(r.meal_type)));
   const snacks = sort(filtered.filter(r => !r.is_side && SNACK_TYPES.includes(r.meal_type)));
@@ -641,6 +645,16 @@ export default function App() {
                   </div>
                 </section>
               )}
+              {breakfasts.length > 0 && (
+                <section style={{ marginBottom: 40 }}>
+                  <h2 style={{ fontSize: 16, fontWeight: 600, color: "#888780", textTransform: "uppercase", letterSpacing: 1, marginBottom: 16 }}>
+                    Breakfast
+                  </h2>
+                  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(260px, 1fr))", gap: 14 }}>
+                    {breakfasts.map(r => <RecipeCard key={r.slug} recipe={r} onClick={setCurrentSlug} allRecipes={recipes} />)}
+                  </div>
+                </section>
+              )}
               {salads.length > 0 && (
                 <section style={{ marginBottom: 40 }}>
                   <h2 style={{ fontSize: 16, fontWeight: 600, color: "#888780", textTransform: "uppercase", letterSpacing: 1, marginBottom: 16 }}>
@@ -668,6 +682,16 @@ export default function App() {
                   </h2>
                   <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(260px, 1fr))", gap: 14 }}>
                     {sides.map(r => <RecipeCard key={r.slug} recipe={r} onClick={setCurrentSlug} allRecipes={recipes} />)}
+                  </div>
+                </section>
+              )}
+              {sauces.length > 0 && (
+                <section style={{ marginBottom: 40 }}>
+                  <h2 style={{ fontSize: 16, fontWeight: 600, color: "#888780", textTransform: "uppercase", letterSpacing: 1, marginBottom: 16 }}>
+                    Sauces & Toppings
+                  </h2>
+                  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(260px, 1fr))", gap: 14 }}>
+                    {sauces.map(r => <RecipeCard key={r.slug} recipe={r} onClick={setCurrentSlug} allRecipes={recipes} />)}
                   </div>
                 </section>
               )}
