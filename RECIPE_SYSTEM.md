@@ -32,6 +32,7 @@ A public recipe site at https://daves-kitchen.pages.dev built with React, hosted
   "cook_time_minutes": 25,
   "servings": 4,
   "is_side": false,
+  "healthy": false,
   "pairs_with": ["slug-of-paired-recipe"],
   "ingredients": [
     {"amount": "1.5", "unit": "cup", "name": "ingredient name"},
@@ -52,11 +53,20 @@ A public recipe site at https://daves-kitchen.pages.dev built with React, hosted
 - **meal_type**: filter pills are built dynamically — new values appear automatically
 - **protein**: null if not protein-forward (e.g. salads, snacks)
 - **is_side**: true for sides, false for mains, snacks, breakfasts
+- **healthy**: true only if the recipe meets the healthy rule below
 - **pairs_with**: array of slugs; bidirectional linking is automatic in the UI
 - **dietary**: array, can be empty []
 - **ingredients amount**: always a string, numeric value ("0.5" not 0.5)
 - **instructions**: array of strings, one string per step — no numbering, the UI adds numbers
 - **notes**: plain text, supports \n\n paragraph breaks
+
+## Healthy rule
+Set `healthy` to true only if the recipe, as written, meets all of these. The limits are based on a 16g daily saturated fat cap.
+- **Mains and soups** (including breakfast mains): up to 6.5g saturated fat per serving
+- **Everything else** (sides, salads, sauces, appetizers, snacks, desserts, drinks): up to 4g saturated fat per serving
+- **Any recipe**: not mostly sugar, butter, or refined flour, and no pork sausage
+
+Judge the listed ingredients, not a healthier swap mentioned in the notes. If an ingredient offers a choice (such as olive oil or butter), every option should pass.
 
 ## Existing meal_type values
 Main, Breakfast, Salad, Soup, Side, Sauce, Appetizer, Snack, Dessert, Drink
