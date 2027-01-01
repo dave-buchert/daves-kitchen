@@ -6,9 +6,7 @@
   "meal_type": "Main",
   "protein": "Fish",
   "dietary": [
-    "High Protein",
-    "Gluten-Free",
-    "Dairy-Free"
+    "High Protein"
   ],
   "prep_time_minutes": 20,
   "cook_time_minutes": 45,

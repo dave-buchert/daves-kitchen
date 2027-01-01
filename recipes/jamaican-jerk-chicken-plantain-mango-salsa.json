@@ -6,7 +6,6 @@
   "meal_type": "Main",
   "protein": "Chicken",
   "dietary": [
-    "Gluten-Free",
     "Dairy-Free",
     "High Protein"
   ],

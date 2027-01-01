@@ -12,7 +12,7 @@
   "cook_time_minutes": 480,
   "servings": 7,
   "is_side": false,
-  "healthy": false,
+  "healthy": true,
   "pairs_with": [],
   "source_name": "Jen, adapted from Allrecipes The Ultimate Chili",
   "source_url": "https://www.allrecipes.com/recipe/14231/the-ultimate-chili/",

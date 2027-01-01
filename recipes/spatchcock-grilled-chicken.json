@@ -1,7 +1,7 @@
 {
   "slug": "spatchcock-grilled-chicken",
   "title": "Spatchcock Grilled Chicken",
-  "description": "Whole chicken spatchcocked, rubbed with avocado oil and Herbs de Provence, grilled at 400\u2013425\u00b0F with the lid closed and turned every 15 minutes. Crisp skin, juicy meat throughout.",
+  "description": "Whole chicken spatchcocked, rubbed with avocado oil and Herbs de Provence, grilled at 400\u2013425\u00b0F with the lid closed and turned every 15 minutes. Juicy meat throughout, with the skin removed before eating.",
   "cuisine": "American",
   "meal_type": "Main",
   "protein": "Chicken",
@@ -74,8 +74,8 @@
     },
     {
       "time_cue": "T\u20130",
-      "text": "Rest the chicken 10 minutes before carving. The rest is not optional \u2014 it keeps the juices in the meat."
+      "text": "Rest the chicken 10 minutes before carving. The rest is not optional \u2014 it keeps the juices in the meat. Remove and discard the skin before eating."
     }
   ],
-  "notes": "Spatchcocking flattens the bird so it cooks more evenly and faster than a whole roast chicken. The skin gets crispier too since more surface area is exposed.\n\nIf the skin is getting too dark before the meat is done, move the chicken to a cooler part of the grill or tent loosely with foil.\n\nPairs naturally with roasted fingerling potatoes and grilled asparagus -- start the potatoes in the oven before the chicken goes on the grill."
+  "notes": "Grill with the skin on to keep the meat moist, then take it off before eating. Removing it cuts the saturated fat by roughly 3g per serving.\n\nSpatchcocking flattens the bird so it cooks more evenly and faster than a whole roast chicken.\n\nIf the skin is getting too dark before the meat is done, move the chicken to a cooler part of the grill or tent loosely with foil.\n\nPairs naturally with roasted fingerling potatoes and grilled asparagus -- start the potatoes in the oven before the chicken goes on the grill."
 }

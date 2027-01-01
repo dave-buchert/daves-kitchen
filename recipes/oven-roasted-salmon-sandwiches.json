@@ -1,7 +1,7 @@
 {
   "slug": "oven-roasted-salmon-sandwiches",
   "title": "Oven-Roasted Salmon Sandwiches",
-  "description": "Salmon roasted with ghee under foil, served on toasted whole wheat bread with mayo, pesto, avocado, and bread-and-butter pickles.",
+  "description": "Salmon roasted with ghee under foil, served on toasted whole wheat bread with avocado oil mayo, pesto, avocado, and bread-and-butter pickles.",
   "cuisine": "American",
   "meal_type": "Main",
   "protein": "Fish",
@@ -51,7 +51,7 @@
     },
     {
       "id": 5,
-      "name": "mayonnaise",
+      "name": "avocado oil mayonnaise",
       "amount": 2,
       "unit": "tbsp"
     },
@@ -94,7 +94,7 @@
       "time_cue": "T−5 min"
     },
     {
-      "text": "Spread {5} mayo on one slice and {6} pesto on the other. Layer half the salmon, half of {7} avocado, and {8} pickles on each sandwich. Add {9} jalapeño slices if using. Close and serve immediately."
+      "text": "Spread {5} avocado oil mayo on one slice and {6} pesto on the other. Layer half the salmon, half of {7} avocado, and {8} pickles on each sandwich. Add {9} jalapeño slices if using. Close and serve immediately."
     }
   ],
   "notes": "Foil boat vs. sealed packet: a boat keeps the salmon moist and produces a little steam; a sealed packet steams more aggressively. Either works at 425°F for 10 minutes for a ~4.5 oz portion.\n\nAvocado: half a ripe avocado per sandwich. If the avocado is very ripe, a light mash on the bread also works.\n\nPairs well with grilled asparagus or any oven-roasted vegetables."

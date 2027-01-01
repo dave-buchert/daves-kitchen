@@ -13,7 +13,7 @@
   "cook_time_minutes": 55,
   "servings": 4,
   "is_side": false,
-  "healthy": false,
+  "healthy": true,
   "pairs_with": [
     "sauteed-green-beans-onions",
     "green-salad-pears-walnuts-blue-cheese"
@@ -27,7 +27,7 @@
     {
       "amount": "2",
       "unit": "tbsp",
-      "name": "olive oil or butter"
+      "name": "olive oil"
     },
     {
       "amount": "1",
@@ -112,7 +112,7 @@
     },
     {
       "time_cue": "T\u201355 min",
-      "text": "Heat olive oil or butter in a heavy Dutch oven or enamel pan over medium heat. Sear chops 3\u20134 minutes per side until deep golden brown. Work in batches if needed \u2014 don't crowd the pan. Transfer to a plate."
+      "text": "Heat olive oil in a heavy Dutch oven or enamel pan over medium heat. Sear chops 3\u20134 minutes per side until deep golden brown. Work in batches if needed \u2014 don't crowd the pan. Transfer to a plate."
     },
     {
       "time_cue": "T\u201345 min",
@@ -135,5 +135,5 @@
       "text": "Return chops to the pan for 30 seconds to rewarm. Plate chops and spoon vegetables and sauce over the top."
     }
   ],
-  "notes": "Thinner chops (under 1 inch): check doneness at 20 minutes and pull them early; let the vegetables finish another 5\u201310 minutes without the chops.\n\nFlavor swaps: rosemary instead of thyme; apple cider plus a sliced apple for an autumn version.\n\nFor a richer sauce: stir in 1 tbsp butter off heat just before serving for sheen and body."
+  "notes": "Thinner chops (under 1 inch): check doneness at 20 minutes and pull them early; let the vegetables finish another 5\u201310 minutes without the chops.\n\nFlavor swaps: rosemary instead of thyme; apple cider plus a sliced apple for an autumn version."
 }
