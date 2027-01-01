@@ -1,7 +1,7 @@
 {
   "slug": "green-curry-salmon-cashews",
   "title": "Green Curry Salmon with Cashews",
-  "description": "Salmon fillets poached in a coconut green curry with bok choy, finished with lime, scallions, cilantro, and roasted cashews. 35 minutes, one pan.",
+  "description": "Wild salmon fillets poached in a light coconut green curry with bok choy, finished with lime, scallions, cilantro, and roasted cashews. 35 minutes, one pan.",
   "cuisine": "Asian",
   "meal_type": "Main",
   "protein": "Fish",
@@ -24,7 +24,7 @@
     {
       "amount": "4",
       "unit": "",
-      "name": "skinless salmon fillets (6-8 oz each)"
+      "name": "skinless wild salmon fillets (6-8 oz each)"
     },
     {
       "amount": "2",
@@ -32,9 +32,14 @@
       "name": "kosher salt, divided"
     },
     {
-      "amount": "1",
+      "amount": "0.5",
       "unit": "14-oz can",
-      "name": "full-fat coconut milk"
+      "name": "light coconut milk"
+    },
+    {
+      "amount": "0.75",
+      "unit": "cup",
+      "name": "low-sodium chicken or vegetable broth"
     },
     {
       "amount": "0.25",
@@ -98,7 +103,7 @@
     },
     {
       "time_cue": "T\u201320 min",
-      "text": "Combine coconut milk, curry paste, ginger, garlic, and remaining 1 tsp salt in a large high-sided skillet over medium heat. Cook, stirring occasionally, until simmering, 5\u20136 minutes."
+      "text": "Combine coconut milk, broth, curry paste, ginger, garlic, and remaining 1 tsp salt in a large high-sided skillet over medium heat. Cook, stirring occasionally, until simmering, 5\u20136 minutes."
     },
     {
       "time_cue": "T\u201314 min",
@@ -106,12 +111,12 @@
     },
     {
       "time_cue": "T\u20138 min",
-      "text": "Cover pan and cook over medium-low heat until salmon is just cooked through and flesh is opaque, 6\u20138 minutes. Remove from heat and pour lime juice over salmon."
+      "text": "Cover pan and cook over medium-low heat until the salmon is opaque and reaches 145\u00b0F in the thickest part, 6\u20138 minutes. Remove from heat and pour lime juice over salmon."
     },
     {
       "time_cue": "T\u20130",
       "text": "Scatter scallions, cilantro, cashews, and chile (if using) over the top. Serve with rice alongside if using."
     }
   ],
-  "notes": "The healthy tag applies when using light or non-fat coconut milk. Full-fat coconut milk is high in saturated fat and changes the nutritional profile significantly.\n\nGreen curry paste brands vary significantly in heat. Taste your paste before adding -- if it's very spicy, start with 3 tbsp and adjust.\n\nWorks well over rice or on its own as a lower-carb option with just the bok choy."
+  "notes": "Roughly 6g saturated fat per serving with wild salmon and half a can of light coconut milk. A full can of full-fat coconut milk takes it to about 22g. Farmed salmon adds 3 to 4g. The broth replaces the liquid, so the sauce is thinner and brothier. Freeze the rest of the coconut milk.\n\nGreen curry paste brands vary significantly in heat. Taste your paste before adding -- if it's very spicy, start with 3 tbsp and adjust.\n\nWorks well over rice or on its own as a lower-carb option with just the bok choy."
 }

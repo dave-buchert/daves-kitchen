@@ -32,11 +32,6 @@
     {
       "amount": "2",
       "unit": "tbsp",
-      "name": "unsalted butter"
-    },
-    {
-      "amount": "1",
-      "unit": "tbsp",
       "name": "olive oil"
     },
     {
@@ -73,7 +68,7 @@
   "instructions": [
     {
       "time_cue": "T\u201320 min",
-      "text": "Heat butter and olive oil in a large skillet over medium heat until butter is melted and bubbly."
+      "text": "Heat olive oil in a large skillet over medium heat until it shimmers."
     },
     {
       "time_cue": "T\u201318 min",

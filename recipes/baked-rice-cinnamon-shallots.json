@@ -30,7 +30,7 @@
     {
       "amount": "2",
       "unit": "tbsp",
-      "name": "olive oil (plus extra for drizzling)"
+      "name": "olive oil (for shallots, plus a little for drizzling)"
     },
     {
       "amount": "1",
@@ -53,9 +53,9 @@
       "name": "star anise"
     },
     {
-      "amount": "40",
-      "unit": "g",
-      "name": "butter (about 3 tbsp)"
+      "amount": "2",
+      "unit": "tbsp",
+      "name": "olive oil (for rice)"
     },
     {
       "amount": "800",
@@ -86,7 +86,7 @@
   "instructions": [
     {
       "time_cue": "T\u201355 min",
-      "text": "Preheat oven to 375\u00b0F (190\u00b0C fan). Peel and halve the shallots, then slice each half into thin strips lengthways. Transfer to a deep ovenproof dish, drizzle generously with olive oil and sea salt, and bake for 15 minutes."
+      "text": "Preheat oven to 375\u00b0F (190\u00b0C fan). Peel and halve the shallots, then slice each half into thin strips lengthways. Transfer to a deep ovenproof dish, toss with 2 tbsp olive oil and the sea salt, and bake for 15 minutes."
     },
     {
       "time_cue": "T\u201340 min",
@@ -94,7 +94,7 @@
     },
     {
       "time_cue": "T\u201338 min",
-      "text": "Add rice to the dish with the shallots and caraway seeds and stir to combine. Pour over the warm stock, add butter, cinnamon stick, and star anise. Cover tightly with foil, ensuring no air escapes."
+      "text": "Add rice to the dish with the shallots and caraway seeds and stir to combine. Pour over the warm stock, add 2 tbsp olive oil, cinnamon stick, and star anise. Cover tightly with foil, ensuring no air escapes."
     },
     {
       "time_cue": "T\u201335 min",
@@ -102,7 +102,7 @@
     },
     {
       "time_cue": "T\u20130",
-      "text": "Remove foil, discard cinnamon stick and star anise, and fluff rice with a fork. Season to taste. Transfer to a serving bowl, drizzle with olive oil, and top with almonds, mint leaves, and fresh lemon zest."
+      "text": "Remove foil, discard cinnamon stick and star anise, and fluff rice with a fork. Season to taste. Transfer to a serving bowl, drizzle lightly with olive oil, and top with almonds, mint leaves, and fresh lemon zest."
     }
   ],
   "notes": "Baking rice rather than cooking it on the stovetop infuses far more flavor and requires almost no attention -- ideal for entertaining.\n\nWarm the stock before adding -- cold stock will throw off the bake time.\n\nIf banana shallots aren't available, regular shallots work fine. Use 5-6 of them."

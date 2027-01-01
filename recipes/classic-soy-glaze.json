@@ -14,7 +14,7 @@
   "cook_time_minutes": 8,
   "servings": 8,
   "is_side": false,
-  "healthy": true,
+  "healthy": false,
   "pairs_with": [
     "salmon-avocado-brown-rice-bowls",
     "cedar-plank-salmon-pinot-gris"
