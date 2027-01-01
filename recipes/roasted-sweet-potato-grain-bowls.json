@@ -1,0 +1,157 @@
+{
+  "slug": "roasted-sweet-potato-grain-bowls",
+  "title": "Roasted Sweet Potato Grain Bowls with Tahini-Balsamic Dressing",
+  "description": "Roasted sweet potato, red onion, and kale over herbed brown and wild rice, finished with a creamy tahini-balsamic dressing.",
+  "cuisine": "American",
+  "meal_type": "Main",
+  "protein": null,
+  "dietary": [
+    "Vegan",
+    "Vegetarian",
+    "Gluten-Free",
+    "Dairy-Free",
+    "High Fiber"
+  ],
+  "prep_time_minutes": 20,
+  "cook_time_minutes": 45,
+  "servings": 4,
+  "is_side": false,
+  "healthy": true,
+  "pairs_with": [],
+  "source_name": "Every Salad Ever, p. 40",
+  "source_url": null,
+  "ingredients": [
+    {
+      "id": 0,
+      "name": "tahini",
+      "amount": 0.33,
+      "unit": "cup"
+    },
+    {
+      "id": 1,
+      "name": "white balsamic vinegar",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": 2,
+      "name": "water, plus more to thin the dressing",
+      "amount": 3,
+      "unit": "tbsp"
+    },
+    {
+      "id": 3,
+      "name": "freshly squeezed lemon juice",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": 4,
+      "name": "pure maple syrup",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": 5,
+      "name": "reduced-sodium soy sauce (use tamari for gluten-free)",
+      "amount": 1,
+      "unit": "tsp"
+    },
+    {
+      "id": 6,
+      "name": "sea salt, for dressing",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": 7,
+      "name": "freshly ground black pepper, for dressing",
+      "amount": 0.125,
+      "unit": "tsp"
+    },
+    {
+      "id": 8,
+      "name": "low-sodium vegetable broth",
+      "amount": 2,
+      "unit": "cups"
+    },
+    {
+      "id": 9,
+      "name": "uncooked brown-and-wild-rice blend",
+      "amount": 1,
+      "unit": "cup"
+    },
+    {
+      "id": 10,
+      "name": "fresh cilantro or parsley, minced",
+      "amount": 2,
+      "unit": "tbsp"
+    },
+    {
+      "id": 11,
+      "name": "large sweet potato (about 1 lb), peeled and diced",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "id": 12,
+      "name": "medium red onion, cut into 8 wedges",
+      "amount": 1,
+      "unit": ""
+    },
+    {
+      "id": 13,
+      "name": "olive oil, for sweet potato and onion",
+      "amount": 1,
+      "unit": "tbsp"
+    },
+    {
+      "id": 14,
+      "name": "sea salt, for vegetables",
+      "amount": 0.5,
+      "unit": "tsp"
+    },
+    {
+      "id": 15,
+      "name": "freshly ground black pepper, for vegetables",
+      "amount": 0.25,
+      "unit": "tsp"
+    },
+    {
+      "id": 16,
+      "name": "large kale leaves, ribs removed, chopped",
+      "amount": 3,
+      "unit": ""
+    },
+    {
+      "id": 17,
+      "name": "olive oil, for kale",
+      "amount": 1,
+      "unit": "tsp"
+    }
+  ],
+  "instructions": [
+    {
+      "text": "Make the dressing: whisk {0} tahini, {1} white balsamic vinegar, {2} water, {3} lemon juice, {4} maple syrup, {5} soy sauce, {6} salt, and {7} black pepper until smooth. Add a little more water if it's too thick to drizzle. Chill until needed."
+    },
+    {
+      "text": "Start the rice: bring {8} vegetable broth and {9} rice blend to a boil in a medium pot. Cover, turn the heat to low, and simmer until the rice is tender and the broth is gone, using the time on the package. Off the heat, stir in {10} cilantro or parsley and keep covered."
+    },
+    {
+      "text": "While the rice cooks, heat the oven to 450°F. Line a medium baking sheet with parchment or lightly oil it."
+    },
+    {
+      "text": "In a large bowl, toss {11} diced sweet potato and {12} red onion with {13} olive oil, {14} salt, and {15} black pepper. Arrange in one layer on the baking sheet (keep the bowl for the kale). Roast 20 minutes, stirring at the 10-minute mark and watching for burning."
+    },
+    {
+      "text": "Meanwhile, put {16} chopped kale leaves in the same bowl with {17} olive oil and a pinch each of salt and pepper. Massage by hand until the kale softens."
+    },
+    {
+      "text": "Scatter the kale over the roasted vegetables and return the pan to the oven for 5 minutes."
+    },
+    {
+      "text": "Split the rice among the serving bowls, pile on the vegetables, and drizzle with dressing. Serve right away."
+    }
+  ],
+  "notes": "Quinoa or farro works in place of the rice blend (farro is not gluten-free). Adjust the liquid and cooking time to the grain.\n\nPer serving: 483 calories, 14.9 g fat (2.2 g saturated), 10.5 g protein, 78 g carbohydrate, 8 g fiber, 13 g sugars, 643 mg sodium."
+}
