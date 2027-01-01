@@ -52,7 +52,7 @@ A public recipe site at https://daves-kitchen.pages.dev built with React, hosted
 - **slug**: lowercase, hyphens only, must be unique, matches filename
 - **meal_type**: filter pills are built dynamically — new values appear automatically
 - **protein**: null if not protein-forward (e.g. salads, snacks)
-- **is_side**: true for sides, false for mains, snacks, breakfasts
+- **is_side**: true for sides, false for mains, salads, snacks, breakfasts. Salads and slaws use meal_type Salad; setting is_side to true would move them into the Sides section
 - **healthy**: true only if the recipe meets the healthy rule below
 - **pairs_with**: array of slugs; bidirectional linking is automatic in the UI
 - **dietary**: array, can be empty []

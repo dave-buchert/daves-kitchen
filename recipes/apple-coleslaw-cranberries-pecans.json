@@ -11,7 +11,7 @@
   "prep_time_minutes": 15,
   "cook_time_minutes": 0,
   "servings": 8,
-  "is_side": true,
+  "is_side": false,
   "pairs_with": [],
   "source_url": "https://www.bowlofdelicious.com/wprm_print/apple-coleslaw-with-cranberries-and-pecans",
   "ingredients": [

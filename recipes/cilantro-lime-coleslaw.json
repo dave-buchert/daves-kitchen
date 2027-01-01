@@ -3,7 +3,7 @@
   "title": "Cilantro-Lime Coleslaw",
   "description": "A simple, bright coleslaw with cilantro, lime, and a light creamy dressing. Works as a side or as a topping for tacos, fish, or wraps.",
   "cuisine": "American",
-  "meal_type": "Side",
+  "meal_type": "Salad",
   "protein": null,
   "dietary": [
     "Dairy-Free",
@@ -13,7 +13,7 @@
   "prep_time_minutes": 10,
   "cook_time_minutes": 0,
   "servings": 4,
-  "is_side": true,
+  "is_side": false,
   "healthy": true,
   "pairs_with": [
     "shrimp-tacos-cilantro-lime-slaw",
