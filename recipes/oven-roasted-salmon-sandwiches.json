@@ -1,7 +1,7 @@
 {
   "slug": "oven-roasted-salmon-sandwiches",
   "title": "Oven-Roasted Salmon Sandwiches",
-  "description": "Salmon roasted with ghee under foil, served on toasted whole wheat bread with avocado oil mayo, pesto, avocado, and bread-and-butter pickles.",
+  "description": "Wild salmon roasted in foil with lemon, served on toasted whole wheat bread with avocado oil mayo, pesto, avocado, and bread-and-butter pickles.",
   "cuisine": "American",
   "meal_type": "Main",
   "protein": "Fish",
@@ -21,15 +21,15 @@
   "ingredients": [
     {
       "id": 0,
-      "name": "salmon fillet",
+      "name": "wild salmon fillet",
       "amount": 9,
       "unit": "oz"
     },
     {
       "id": 1,
-      "name": "ghee",
-      "amount": 2,
-      "unit": "tsp"
+      "name": "lemon, thinly sliced",
+      "amount": 0.5,
+      "unit": ""
     },
     {
       "id": 2,
@@ -52,13 +52,13 @@
     {
       "id": 5,
       "name": "avocado oil mayonnaise",
-      "amount": 2,
+      "amount": 1,
       "unit": "tbsp"
     },
     {
       "id": 6,
       "name": "prepared pesto",
-      "amount": 2,
+      "amount": 1,
       "unit": "tbsp"
     },
     {
@@ -75,18 +75,18 @@
     },
     {
       "id": 9,
-      "name": "Trader Joe's sweet and spicy jalapeño slices (optional)",
+      "name": "sweet and spicy pickled jalapeño slices (optional)",
       "amount": 1,
       "unit": "tbsp"
     }
   ],
   "instructions": [
     {
-      "text": "Heat the oven to 425°F. Place {0} salmon skin side down on a sheet of foil. Dot with {1} ghee and season with {2} salt and {3} pepper. Fold the foil into a sealed packet or crimp the edges into a boat.",
+      "text": "Heat the oven to 425°F. Place {0} salmon skin side down on a sheet of foil. Season with {2} salt and {3} pepper, then lay {1} lemon slices on top. Fold the foil into a sealed packet or crimp the edges into a boat.",
       "time_cue": "T−15 min"
     },
     {
-      "text": "Roast 10 minutes. The salmon is done when it flakes easily with a fork and is opaque through the thickest part. Let it rest in the foil 2 minutes, then break into large chunks.",
+      "text": "Roast 7 to 10 minutes, checking early since wild salmon is lean and dries out fast. It is done when the thickest part reaches 145°F and flakes easily with a fork. Let it rest in the foil 2 minutes, then discard the lemon and skin and break into large chunks.",
       "time_cue": "T−10 min"
     },
     {
@@ -94,8 +94,8 @@
       "time_cue": "T−5 min"
     },
     {
-      "text": "Spread {5} avocado oil mayo on one slice and {6} pesto on the other. Layer half the salmon, half of {7} avocado, and {8} pickles on each sandwich. Add {9} jalapeño slices if using. Close and serve immediately."
+      "text": "For each sandwich, spread half of {5} avocado oil mayo on one slice and half of {6} pesto on the other. Layer half the salmon, half of {7} avocado, and {8} pickles on each sandwich. Add {9} jalapeño slices if using. Close and serve immediately."
     }
   ],
-  "notes": "Foil boat vs. sealed packet: a boat keeps the salmon moist and produces a little steam; a sealed packet steams more aggressively. Either works at 425°F for 10 minutes for a ~4.5 oz portion.\n\nAvocado: half a ripe avocado per sandwich. If the avocado is very ripe, a light mash on the bread also works.\n\nPairs well with grilled asparagus or any oven-roasted vegetables."
+  "notes": "No added fat needed: the salmon steams in its own moisture in the foil. Wild salmon with no ghee and light mayo and pesto keeps this to roughly 5.5g saturated fat per sandwich. Farmed salmon adds about 2g.\n\nFoil boat vs. sealed packet: a boat keeps the salmon moist and produces a little steam; a sealed packet steams more aggressively. Either works at 425°F for 7 to 10 minutes for a ~4.5 oz portion.\n\nAvocado: half a ripe avocado per sandwich. If the avocado is very ripe, a light mash on the bread also works.\n\nPairs well with grilled asparagus or any oven-roasted vegetables."
 }
